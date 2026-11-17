@@ -12,8 +12,6 @@ Complex::Complex(const Complex& aRval)
 }
 
 Complex::~Complex() {
-    re_ = 0.0;
-    im_ = 0.0;
 }
 
 void Complex::set(double aRe, double aIm) {
