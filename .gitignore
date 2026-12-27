@@ -6,3 +6,5 @@ check_const
 check_compare
 # сгенерированная документация Doxygen
 doc/
+# каталоги сборки (вариант 2)
+bin/
